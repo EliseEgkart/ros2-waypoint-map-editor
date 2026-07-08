@@ -1,0 +1,44 @@
+waypoints:
+  start:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  station_1_sub_goal:
+    position:
+      x: 1.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  station_1_goal:
+    position:
+      x: 1.5
+      y: 0.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+sequence:
+  - start
+  - station_1_sub_goal
+  - station_1_goal
+frame_id: map
+stations:
+  1:
+    name: station_1
+    sequence:
+      - station_1_sub_goal
+      - station_1_goal
+    post_process: true
+

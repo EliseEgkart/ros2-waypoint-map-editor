@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ros2_waypoint_map_editor</name>
+  <version>0.1.0</version>
+  <description>ROS2 occupancy-map waypoint editor with station workflows.</description>
+  <maintainer email="ky942400@gmail.com">moonshot</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>python3-pil</exec_depend>
+  <exec_depend>python3-tk</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
